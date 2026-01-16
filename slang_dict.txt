@@ -1,0 +1,122 @@
+# Suomen slangisanakirja
+# Muoto: SLANGI<TAB>YLEISKIELI<TAB>OSA<TAB>KATEGORIA
+
+
+# ========== NIMET JA PAIKANNIMET ==========
+# KAUPUNGIT JA ALUEET
+Stadi	Helsinki	N	PAIKKANIMI
+Hesa	Helsinki	N	PAIKKANIMI
+Berkka	Kallio	N	PAIKKANIMI
+Sörkkä	Sörnäinen	N	PAIKKANIMI
+Chicago	Hakaniementorin_itäreuna	N	PAIKKANIMI
+citi	keskusta	N	PAIKKANIMI
+
+# VIIHDE & MEDIA
+leffa	elokuva	N	VIIHDE
+telkkari	televisio	N	ELEKTRONIIKKA
+stereot	äänentoisto	N	ELEKTRONIIKKA
+pelikonsole	pelikonsoli	N	PELAAMINEN
+pleikkari	PlayStation	N	PELAAMINEN
+nintis	Nintendo	N	PELAAMINEN
+teli	televisio	N	ELEKTRONIIKKA
+biisi	kappale	N	MUSIIKKI
+keikka	konsertti	N	MUSIIKKI
+räppi	rap-musiikki	N	MUSIIKKI
+fiilis	tunne	N	TUNTEET
+
+# RUOKA & RAVINTOLAT
+snägäri	nakkikioski	N	RUOKA
+mäkkäri	McDonald's	N	RUOKA
+hese	Hesburger	N	RUOKA
+grillis	grillikioski	N	RUOKA
+pizza	pitsa	N	RUOKA
+burgeri	hampurilainen	N	RUOKA
+
+# OSTOKSET BAARISSA
+stoge	tupakka	N	TUPAKKA
+rööki	tupakka	N	TUPAKKA
+bisse	olut	N	JUOMA
+börsta	olut	N	JUOMA
+kalja	olut	N	JUOMA
+fika	kahvi	N	JUOMA
+
+# TYÖ & OPISKELU
+duuni	työ	N	TYÖ
+lafka	työpaikka	N	TYÖ
+konttori	toimisto	N	TYÖ
+proggis	projekti	N	TYÖ/OPISKELU
+läksy	kotitehtävä	N	OPISKELU
+tenttu	tentti	N	OPISKELU
+läppäri	kannettava_tietokone	N	TEKNIIKKA
+kone	tietokone	N	TEKNIIKKA
+mobiili	matkapuhelin	N	TEKNIIKKA
+
+# LIIKENNE
+bemari	auto	N	LIIKENNE
+mopo	moottoripyörä	N	LIIKENNE
+fillari	polkupyörä	N	LIIKENNE
+rälläkka	raitiovaunu	N	LIIKENNE
+ratikka		raitiovaunu	N	LIIKENNE
+
+# RAHA
+fisu	raha	N	RAHA
+setti	raha	N	RAHA
+femma	viisi_euroa	N	RAHA
+kymppi	kymmenen_euroa	N	RAHA
+bööna	raha	N	RAHA
+
+
+# ========== BÖ-SANASTO ==========
+bönsä	isohko/suurehko	ADJ	KOKO
+böntsö	lihava	ADJ	ULKONÄKÖ
+börjaa	aloittaa/alkaa	V	TOIMINTA
+börje	oksennus	N	KEHO
+bösa	pyssy/ampuma-ase	N	ASE
+bötsää	varastaa	V	TOIMINTA
+böödi	lintu	N	ELÄIN
+böökaa	meikata	V	ULKONÄKÖ
+böösat	housut	N	VAATTEET
+
+# IHMISET
+böndeläinen	maalainen	N	IHMINEN
+bemari	henkilö	N	IHMINEN
+tyyppi	henkilö	N	IHMINEN
+jätkä	kaveri	N	IHMINEN
+tyttö	tyttö	N	IHMINEN
+chicsi	hyvännäköinen_tyttö	N	IHMINEN
+chigu	hyvännäköinen_tyttö	N	IHMINEN
+tyyppi	henkilö	N	IHMINEN
+jätkä	kaveri	N	IHMINEN
+
+# VERBIT
+dokkaan	ymmärtää	V	MIELI
+tsägätä	ymmärtää	V	MIELI
+säätää	tehdä	V	TOIMINTA
+röökiä	polttaa_tupakkaa	V	TOIMINTA
+bailata	juhlia	V	SOSIAALINEN
+deettaa	seurustella	V	SOSIAALINEN
+fiilistellä	tuntea	V	TUNTEET
+höpöttää	höpötellä	V	PUHE
+googlata	etsiä_Googlen_avulla	V	TEKNIIKKA
+chillaa	rentoutua	V	RENTOUTUMINEN
+tsillaa	olla/hengailla/ottaa_rennosti	V	RENTOUTUMINEN
+chillaa	esiintyä/olla_kaunis	V	ULKONÄKÖ
+
+# ADJEKTIIVIT
+kiva	hauska	ADJ	YLEINEN
+skaala	hyvä	ADJ	YLEINEN
+skarppi	terävä	ADJ	ÄLY
+tökkeä	tyhmä	ADJ	ÄLY
+nätti	kaunis	ADJ	ULKONÄKÖ
+jepa	hyvä	ADJ	YLEINEN
+makea	siisti	ADJ	YLEINEN
+makee	makea	ADJ	YLEINEN
+siisti	siisti	ADJ	YLEINEN
+höhlä	tyhmä	ADJ	ÄLY
+
+# INTERJEKTIOIT
+noni	okei	INTERJ	YLEINEN
+jep	joo	INTERJ	SUOSTUMUS
+moi	hei	INTERJ	TERVEHDYS
+moro	hei	INTERJ	TERVEHDYS
+heippa	hei	INTERJ	HYVÄSTELYT
